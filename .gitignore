@@ -1,0 +1,20 @@
+# Data (download from Hugging Face, see README)
+*.parquet
+*.duckdb
+*.duckdb.wal
+data/*
+!data/events_annotated.xlsx
+results/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor
+.vscode/
+tempCodeRunnerFile.py
+
+# Secrets
+.env
